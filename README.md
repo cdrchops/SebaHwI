@@ -4,12 +4,6 @@ Fictional Language
 to test run:\
 ./gradlew clean runTestSebaHwI
 
----
-title: SebaHwI Language Reference Grammar Guide
-dateCreated: 10Dec26T10:48:04
-dateModified: 10Dec26T11:21:51
----
-
 # SebaHwI Language Reference & Grammar Guide
 
 **SebaHwI** (`sebaHwI`, literally *"our language"*) is a synthetic, agglutinative constructed language featuring polypersonal verb agreement (subject and object prefixes fused directly onto verb stems), suffix-based tense/mood marking, postposed possessive clitics, and a three-way noun gender system.
